@@ -26,6 +26,9 @@ chmod +x dzscrape
 
 # to be able to use it outisde of a repo directory add it into directory from your $PATH, for example
 cp dzscrape $HOME/.local/bin/
+
+# retrieve an ARL token from an authenticated deezer browser session (Developer Tools -> Application tab -> Cookies -> arl) and add it to environmental variables for your shell config
+export DEEZER_ARL="<your-arl-token>"
 ```
 ## Usage
 ```
